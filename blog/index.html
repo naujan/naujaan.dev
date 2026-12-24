@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head land="en-US">
+<meta charset="UTF-8">
+<meta name="author" content="Jan Pawlowicz AKA naujaan">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="naujaan - portfolio with correct technology">
+<title>naujaan - Blog</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/assets/favicon.ico">
+</head>
+<body>
+	<header>
+		<img src="/assets/favicon.svg" alt="logo">
+		<h1>naujaan</h1>
+		<p>I just miss the old times of the internet</p>
+		<nav>
+			<a href="/index.html">Home</a>
+			<a target="_blank" href="https://www.github.com/naujan">Github</a>
+			<a href="mailto:contact@naujaan.dev">Email</a>
+		</nav>
+	</header>
+	<main>
+		<h3>Blog</h3>
+		<p>My blog is currently a work in progress.</p>
+	</main>
+	<footer>
+		<p><strong>&copy; <span id="date"></span> naujaan</strong></p>
+	</footer>
+	<script>
+		document.addEventListener("DOMContentLoaded", () => {
+			const date_span = document.getElementById("date");
+
+			let now = new Date();
+			date_span.innerText = now.getFullYear(); 
+		})
+	</script>
+</body>
+</html>
+

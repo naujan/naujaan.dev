@@ -1,0 +1,38 @@
+html {
+	background: #AFAFFA;
+}
+body {
+	text-align: center;
+	margin: 0 auto;
+	padding: 15px;
+	max-width: 700px;
+}
+h1 {
+	margin: 0;
+}
+header p {
+	margin: 0.20em 0;
+}
+main p {
+	text-align: justify;
+	font-size: 1em;
+}
+nav {
+	padding: 15px;
+	display: inline-flex;
+	gap: 25px;
+	flex-wrap: wrap;
+	justify-content: center;
+	border-bottom: 1px solid black;
+}
+img {
+	width: auto;
+	height: 120px;
+
+}
+footer {
+	border: 1px dashed black;
+}
+a:any-link {
+	color: #2737FF;
+}
